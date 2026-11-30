@@ -19,6 +19,7 @@
     "@fontsource/sniglet": "^5.3.0",
     "asciinema-player": "^3.17.0",
     "astro": "^7.3.2",
+    "iconify-icon": "^3.0.5",
     "svelte": "^5.57.1"
   },
   "allowScripts": {

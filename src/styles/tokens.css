@@ -1,0 +1,155 @@
+:root {
+	/* Hues (same in both themes) */
+	--strawberry: #cf8282;
+	--orange: #d4a266;
+	--lemon: #e3cd7f;
+	--leaf: #9ccc96;
+	--mint: #99cfac;
+	--sky: #90cdde;
+	--blueberry: #9bb0de;
+	--grape: #9b98d6;
+	--plum: #aa99d1;
+	--lavender: #cca3d6;
+	--lilac: #dbb4d3;
+	--pink: #edb7ca;
+
+	/* Neutrals: Milk Tea (light) */
+	--foam: #f8f4e9;
+	--cream: #f0e8da;
+	--base: #e6d9c8;
+	--tea: #decec1;
+	--subtext-2: #6b564b;
+	--subtext-1: #4f453f;
+	--text: #403732;
+	--highlight: #383029;
+
+	--bg: var(--foam);
+	--bg-alt: var(--cream);
+	--surface: var(--base);
+	--border: var(--tea);
+	--ink: var(--highlight);
+	--ink-soft: var(--text);
+	--ink-dim: var(--subtext-1);
+	--subtext: var(--subtext-2);
+
+	/* Semantic roles (accent is a per-project suggestion, so swap freely) */
+	--accent: var(--strawberry);
+	--success: var(--leaf);
+	--warning: var(--orange);
+	--error: var(--strawberry);
+
+	/* Mix steps */
+	--mix-1: 4%;
+	--mix-2: 8%;
+	--mix-3: 15%;
+	--mix-4: 25%;
+	--mix-5: 40%;
+	--mix-6: 60%;
+
+	--accent-4: color-mix(in oklch, var(--accent) 4%, var(--surface));
+	--accent-8: color-mix(in oklch, var(--accent) 8%, var(--surface));
+	--accent-15: color-mix(in oklch, var(--accent) 15%, var(--surface));
+	--accent-25: color-mix(in oklch, var(--accent) 25%, var(--surface));
+	--accent-40: color-mix(in oklch, var(--accent) 40%, var(--surface));
+	--accent-60: color-mix(in oklch, var(--accent) 60%, var(--surface));
+
+	--success-4: color-mix(in oklch, var(--success) 4%, var(--surface));
+	--success-8: color-mix(in oklch, var(--success) 8%, var(--surface));
+	--success-15: color-mix(in oklch, var(--success) 15%, var(--surface));
+	--success-25: color-mix(in oklch, var(--success) 25%, var(--surface));
+	--success-40: color-mix(in oklch, var(--success) 40%, var(--surface));
+	--success-60: color-mix(in oklch, var(--success) 60%, var(--surface));
+
+	--warning-4: color-mix(in oklch, var(--warning) 4%, var(--surface));
+	--warning-8: color-mix(in oklch, var(--warning) 8%, var(--surface));
+	--warning-15: color-mix(in oklch, var(--warning) 15%, var(--surface));
+	--warning-25: color-mix(in oklch, var(--warning) 25%, var(--surface));
+	--warning-40: color-mix(in oklch, var(--warning) 40%, var(--surface));
+	--warning-60: color-mix(in oklch, var(--warning) 60%, var(--surface));
+
+	--error-4: color-mix(in oklch, var(--error) 4%, var(--surface));
+	--error-8: color-mix(in oklch, var(--error) 8%, var(--surface));
+	--error-15: color-mix(in oklch, var(--error) 15%, var(--surface));
+	--error-25: color-mix(in oklch, var(--error) 25%, var(--surface));
+	--error-40: color-mix(in oklch, var(--error) 40%, var(--surface));
+	--error-60: color-mix(in oklch, var(--error) 60%, var(--surface));
+
+	/* Neutral roles */
+	--border-color: var(--border);
+	--text-muted: var(--subtext-1);
+	--text-subtle: var(--subtext-2);
+
+	/* Typography */
+	--font-display: 'Fredoka Variable', 'Fredoka', ui-rounded, sans-serif;
+	--font-body: 'Sniglet', ui-rounded, sans-serif;
+	--font-mono: 'Monaspace Neon', monospace;
+	--weight-regular: 400;
+	--weight-medium: 500;
+	--weight-semibold: 600;
+	--measure: 80ch;
+
+	--text-xs: 0.75rem;
+	--text-sm: 0.875rem;
+	--text-base: 1rem;
+	--text-lg: 1.25rem;
+	--text-xl: 1.563rem;
+	--text-2xl: 1.953rem;
+	--text-3xl: 2.441rem;
+
+	--leading-heading: 1.2;
+	--leading-body: 1.6;
+	--leading-small: 1.5;
+
+	/* Spacing and radius */
+	--space-1: 0.25rem;
+	--space-2: 0.5rem;
+	--space-3: 0.75rem;
+	--space-4: 1rem;
+	--space-5: 1.5rem;
+	--space-6: 2rem;
+	--space-7: 3rem;
+	--space-8: 4rem;
+
+	--radius-sm: 0.5rem;
+	--radius-md: 1rem;
+	--radius-lg: 1.5rem;
+	--radius-full: 999px;
+
+	/* Elevation: borders first, shadows only for the floating Shell */
+	--border-thin: 1px;
+	--border-thick: 2px;
+	--shadow-float: 0 8px 24px color-mix(in oklch, var(--subtext-2) 15%, transparent);
+
+	/* Motion */
+	--duration-fast: 150ms;
+	--duration-base: 250ms;
+	--ease: cubic-bezier(0.2, 0, 0, 1);
+
+	/* Icons */
+	--icon-sm: 1rem;
+	--icon-md: 1.25rem;
+	--icon-stroke: 1.5; /* on a 24px grid */
+}
+
+/* Tiramisu (dark): only the neutrals and accent change */
+[data-theme='dark'] {
+	--foam: #6b564b;
+	--cream: #4f453f;
+	--base: #403732;
+	--tea: #383029;
+	--subtext-2: #decec1;
+	--subtext-1: #e6d9c8;
+	--text: #f0e8da;
+	--highlight: #f8f4e9;
+
+	--bg: var(--tea);
+	--bg-alt: var(--base);
+	--surface: var(--cream);
+	--border: var(--foam);
+	--ink: var(--highlight);
+	--ink-soft: var(--text);
+	--ink-dim: var(--subtext-1);
+	--subtext: var(--subtext-2);
+	--accent: var(--pink);
+}
+

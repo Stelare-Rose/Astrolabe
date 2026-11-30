@@ -6,6 +6,9 @@ const sections = [
   { id: 'contact', label: 'Contact' },
 ];
 ---
+<script>
+  import 'iconify-icon';
+</script>
 <nav class="topbar">
   <section class="topbar-right">
     <a href="/#about">
@@ -17,16 +20,19 @@ const sections = [
     <a href={`/#${s.id}`}>{s.label}</a>
     ))}
     <a href="/blog">Blog</a>
-<button style="font-family: MonaspiceNe Nerd Font Mono, monospace" id="flavor-toggle" aria-label="Toggle flavor"></button>
+    <button id="flavor-toggle" aria-label="Toggle flavor">
+      <iconify-icon id="flavor-icon" icon="solar:sun-linear"></iconify-icon>
+    </button>
   </section>
 </nav>
 
 <script>
 const button = document.getElementById('flavor-toggle');
+const flavor = document.getElementById('flavor-icon');
 const root = document.documentElement;
 
 function updateIcon() {
-  button.textContent = root.getAttribute('data-flavor') === 'milktea' ? '☀︎' : '⏾';
+  flavor.icon = root.getAttribute('data-flavor') === 'milktea' ? 'solar:sun-linear' : 'solar:moon-linear';
 }
 
 updateIcon();
@@ -77,5 +83,8 @@ button.addEventListener('click', () => {
   height: 2.5rem;
   cursor: pointer;
   font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 </style>
